@@ -20,7 +20,7 @@
 
 ### 🔭 Hiện tại / Currently
 
-- 🔭 Đang phát triển các công cụ AI/ML cho bảo mật và các hệ thống multi-agent *(cập nhật dòng này khi bạn chốt dự án mới cụ thể)*
+- 🔭 Đang phát triển các công cụ AI/ML cho bảo mật và các hệ thống multi-agent
 - 🌱 Đào sâu thêm: RAG, LLM agent orchestration, ứng dụng AI trong red-team/blue-team
 - 💬 Sẵn sàng trao đổi về: AI for Security, Agentic AI, Applied ML/DL
 
